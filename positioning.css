@@ -1,0 +1,117 @@
+.Body{
+    margin:0px;
+}
+.blue-rectangle{
+    background: blue;
+    width: 200px;
+    height: 100px;
+    position: relative;
+    top: 100px;
+    left: 100px;
+
+}
+
+.green-rectangle{
+    background-color: green;
+    width: 100px;
+    height: 50px;
+    position: relative;
+    left: 50%;
+    top: 10%;
+
+}
+
+.red-rectangle{
+    background-color: red;
+    width: 100px;
+    height: 50px;
+    left: 50%;
+}
+
+.yellow-circle{
+    background: yellow;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    border: 1px solid black;
+    position: absolute;
+    left: -15px;
+    top: -15px;
+    z-index: -1;
+}
+
+.pink-circle{
+    background: #ff00dd;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    border: 1px solid black;
+    position: absolute;
+    right: -15px;
+    top: -15px;
+    z-index: -1;
+}
+
+.orange-circle{
+    background: #ff3c00;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    border: 1px solid black;
+    position: absolute;
+    right: -15px;
+    bottom: -15px;
+    z-index: -1;
+}
+
+.purple-circle{
+    background: #8400ff;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    border: 1px solid black;
+    position: absolute;
+    left: -15px;
+    bottom: -15px;
+    z-index: -1;
+}
+
+.btn{
+    width:100px;
+    padding:4px;
+    position: absolute;
+    left: 50%;
+    top: -10px;
+    transform: translate(-50%);
+}
+
+.rectangle_1{
+    background: blue;
+    width: 200px;
+    height: 100px;
+    position: relative;
+    top: 300px;
+    left: 100px;
+    z-index: 1;
+
+}
+
+.rectangle_2{
+    background-color: #1c8000;
+    width: 200px;
+    height: 100px;
+    position: absolute;
+    left: 220px;
+    top: 160px;
+
+}
+
+.rectangle_3{
+    background-color: #800000;
+    width: 200px;
+    height: 100px;
+    position: absolute;
+    left: 100px;
+    top: 80px;
+
+}
